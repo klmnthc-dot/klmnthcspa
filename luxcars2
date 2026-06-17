@@ -1,0 +1,9 @@
+.car-card h2{font-size:2rem;margin:12px 0 18px}
+.car-card ul{margin:0;padding-left:18px;color:var(--muted);line-height:1.9}
+.badge{margin-top:22px;padding:10px 14px;border-radius:999px;background:rgba(220,38,38,.14);border:1px solid rgba(220,38,38,.3);color:#fecaca}
+.info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:-18px;padding-bottom:40px}
+.info-grid article{padding:24px;border-radius:22px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.info-grid h3{margin-top:0}
+.info-grid p{color:var(--muted);line-height:1.7}
+@media (max-width:900px){.hero-content,.info-grid{grid-template-columns:1fr}.hero-visual{min-height:380px}.nav{padding-bottom:18px}}
+@media (max-width:640px){.hero{padding:16px 14px 30px}.contact-card{grid-template-columns:1fr}.cta-row{flex-direction:column}.btn{width:100%}.hero-visual{min-height:320px}.car-card{padding:22px}.info-grid{margin-top:0}}
